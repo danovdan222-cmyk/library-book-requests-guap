@@ -1,0 +1,20 @@
+[
+  {
+    "id": "QUEUE-01",
+    "input": "requests.csv",
+    "expected_ids": ["B-001", "B-004"],
+    "expected_exit": 0
+  },
+  {
+    "id": "QUEUE-02",
+    "input": "empty.csv",
+    "expected_ids": [],
+    "expected_exit": 0
+  },
+  {
+    "id": "QUEUE-03",
+    "input": "missing-columns.csv",
+    "expected_ids": [],
+    "expected_exit": 2
+  }
+]

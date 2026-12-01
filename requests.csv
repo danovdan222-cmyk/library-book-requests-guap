@@ -1,0 +1,5 @@
+request_id,reader_id,title,status
+B-001,R-101,Два капитана,queued
+B-002,R-102,Белый Бим Чёрное ухо,ready
+B-003,R-103,Алые паруса,closed
+B-004,R-104,Человек-амфибия,queued
